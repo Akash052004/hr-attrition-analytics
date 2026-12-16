@@ -36,13 +36,13 @@ All four tools produced the same headline numbers (1,470 employees, 237 leavers,
 ## Dashboard
 
 ### Page 1: Overview
-![Overview](images/dashboard_page1.png)
+![Overview](images/hr_dashboard_page01.png)
 
 ### Page 2: What drives attrition
-![Drivers](images/dashboard_page2.png)
+![Drivers](images/hr_dashboard_page2.png)
 
 ### Page 3: Risk segments and recommendations
-![Risk](images/dashboard_page3.png)
+![Risk](images/hr_dashboard_page3.png)
 
 ## Key Findings
 
